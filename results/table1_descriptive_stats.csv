@@ -1,0 +1,2 @@
+Sample,Obs,Mean (%),Std Dev (%),Min (%),Max (%),Skewness,Kurtosis,Jarque-Bera,JB p-value
+Full Sample,7261,0.0200,0.7200,-7.2951,6.8606,0.0982,5.5707,9385,0.0000
